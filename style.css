@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css?family=Mukta:700");
+
+:root {
+  --bg: #f3f8fa;
+  --white: #fff;
+  --black: #282936;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Mukta", sans-serif;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--bg);
+}
+.box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+a{
+  position: relative;
+  display: inline-block;
+  outline: none;
+  border: 0;
+  text-decoration: none;
+  background: transparent;
+}
+a.learn-more {
+  width: 192px;
+  height: auto;
+}
+a.learn-more .circle {
+  transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
+  position: relative;
+  display: block;
+  /* margin: 0; */
+  width: 48px;
+  height: 48px;
+  background: var(--black);
+  border-radius: 26px;
+}
+a.learn-more .circle .icon {
+  transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  background: var(--white);
+}
+a.learn-more .circle .icon.arrow {
+  transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
+  left: 10px;
+  width: 18px;
+  height: 2px;
+  background: none;
+}
+a.learn-more .circle .icon.arrow::before {
+  position: absolute;
+  content: "";
+  top: -4px;
+  right: 1px;
+  width: 10px;
+  height: 10px;
+  border-top: 2px solid #fff;
+  border-right: 2px solid #fff;
+  transform: rotate(45deg);
+}
+a.learn-more .button-text {
+  transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px 0;
+  margin: 0 0 0 30px;
+  color: var(--black);
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+}
+a:hover .circle {
+  width: 100%;
+}
+a:hover .circle .icon.arrow {
+  background: var(--white);
+  transform: translate(16px, 0);
+}
+a:hover .button-text {
+  color: var(--white);
+}
